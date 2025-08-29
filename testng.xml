@@ -1,0 +1,14 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="AutomationExerciseTestSuite" verbose="1">
+    <parameter name="browser" value="chrome"/>
+
+    <listeners>
+        <listener class-name="org.example.utils.ExtentReportManager"/>
+    </listeners>
+
+    <test name="SignupTests" preserve-order="true">
+        <classes>
+            <class name="org.example.SignupTest"/>
+        </classes>
+    </test>
+</suite>

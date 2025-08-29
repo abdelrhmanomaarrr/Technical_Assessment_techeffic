@@ -1,0 +1,1 @@
+{"uuid":"edb11260-fe77-407f-aa14-afe8877849a4","name":"org.example.SignupTest.setUp","children":["8a6ecec5-38ac-430d-a323-a12a8a702e6a"],"description":"","befores":[{"name":"setUp","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1756456246510,"stop":1756456251239}],"afters":[],"start":1756456246510,"stop":1756456251239}
